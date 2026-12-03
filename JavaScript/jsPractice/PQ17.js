@@ -18,9 +18,8 @@ function countFruits(fruits){
             eachFruits[fruits[i]]++;
         }else{
             eachFruits[fruits[i]] = 1;
-
-        }
-    }
+        };
+    };
     return eachFruits;
 };
 
