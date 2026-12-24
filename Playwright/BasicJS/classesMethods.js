@@ -5,7 +5,15 @@
 //Methods 
 //Methods are functions defined inside a class.
 //They perform specific actions to that class.
+
+//Constructor 
+// Constructor runs automatically when an object is created.
+// It is used to initialize or set up initial values.
 class loginPage{
+    constructor(){
+        this.nameValue = "Ben Stokes"
+        this.age = 36
+    }
     login(){
         console.log("You are Logged IN!")
     };
@@ -21,3 +29,4 @@ class loginPage{
 
 const loginPageObject = new loginPage();
 loginPageObject.login(); //calling 
+console.log(loginPageObject.nameValue)
