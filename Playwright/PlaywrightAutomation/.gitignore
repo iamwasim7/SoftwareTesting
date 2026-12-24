@@ -1,0 +1,14 @@
+
+# Dependencies
+node_modules/
+
+# Playwright generated files
+playwright-report/
+test-results/
+
+# Debug logs
+npm-debug.log*
+
+# Environment variables
+.env
+.env.*
