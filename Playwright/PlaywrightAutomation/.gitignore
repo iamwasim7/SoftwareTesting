@@ -12,3 +12,15 @@ npm-debug.log*
 # Environment variables
 .env
 .env.*
+
+# Excel temporary files
+~$*.xlsx
+
+# Playwright generated files
+node_modules/
+playwright-report/
+test-results/
+
+# Environment variables
+.env
+.env.*
