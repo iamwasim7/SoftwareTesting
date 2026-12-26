@@ -5,6 +5,15 @@ module.exports = {
     },
 
     text:{
-        productTitle: 'Products'
+        productTitle: 'Products',
+        sauceLabsBackPackText: 'Sauce Labs Backpack',
+        sauceLabBikeLightText: 'Sauce Labs Bike Light'
+    },
+
+    sortOptions:{
+        nameAsc: 'az',
+        nameDesc: 'za',
+        priceLowtoHigh: 'lohi',
+        priceHighttoLow: 'hilo'
     }
-}
+};
